@@ -8,7 +8,7 @@ It is recommended to use orb_it inside a Jupyter Notebook environment as the int
 * Orbits Object (raiden)
   * loadOrb()
   * getOrbHorizons()
-* Backend Functions (for individual integrator functionality see Integrators)
+* Backend Functions (for individual integrator functionality see [Integrators](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Integrators))
   * _propagateOrbits()
   * _generateEphemerides()
   * _orbitDetermination()
