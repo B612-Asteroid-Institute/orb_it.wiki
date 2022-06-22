@@ -1,10 +1,10 @@
-# Introduction
+
 OrbFit's (outdated) documentation can be found here, http://adams.dm.unipi.it/~orbmaint/orbfit/OrbFit/doc/help.html
 
-## How to install OrbFit
+## Installation
 The current install of OrbFit for Linux can be found here, http://adams.dm.unipi.it/~orbmaint/orbfit/. Detailed instructions on how to properly install OrbFit will be coming soon.
 
-## How to run OrbFit with orb_it
+## running with orb_it
 First, you need to import it,
 ```
 from orb_it.backend import ORBFIT
