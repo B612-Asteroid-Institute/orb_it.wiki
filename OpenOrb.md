@@ -1,10 +1,10 @@
-# Introduction to OpenOrb
+
 OpenOrb is another open-source integrator with statistical-ranging features for Orbit Determination. You can find the source code and (incomplete) wiki here, https://github.com/oorb/oorb.
 
-## How to install OpenOrb
+## installation
 Open Orb's [wiki](https://github.com/oorb/oorb/wiki/Installation) provides helpful instructions on how to install OpenOrb. The install must include its python wrapper `pyoorb` for orb_it to work properly.
 
-## How to run OpenOrb with orb_it
+## Running with orb_it
 First you have to import it,
 ```
 from orb_it.backend import PYOORB
