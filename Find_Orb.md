@@ -1,4 +1,4 @@
-# Introduction 
+
 Find_Orb was created by Bill Gray as a personal project to track asteroids. You can find the documentation and software at Project Pluto's website, https://www.projectpluto.com/find_orb.htm.
 
 ## Installation
