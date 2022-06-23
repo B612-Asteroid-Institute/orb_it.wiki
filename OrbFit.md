@@ -1,3 +1,7 @@
+OrbFit is a Fortran-based Orbit Integrator with connections to the [Minor Planet Center](https://www.minorplanetcenter.net/).
+> OrbFit is a software system allowing one to compute the orbits of asteroids (soon also comets) starting from the observations, to propagate these orbits, and to compute predictions on the future (and past) position on the celestial sphere. It is a tool to be used to find a well known asteroid, to recover a lost one, to attribute a small group of observations, to identify two orbits with each other, to study the future (and/or past) close approaches to Earth, thus to assess the risk of an impact, and more.
+
+-*OrbFit Documentation, [What is OrbFit?](http://adams.dm.unipi.it/~orbmaint/orbfit/OrbFit/doc/help.html#whatis)*
 
 OrbFit's (outdated) documentation can be found here, http://adams.dm.unipi.it/~orbmaint/orbfit/OrbFit/doc/help.html
 
