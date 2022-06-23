@@ -4,7 +4,7 @@ It is recommended to use orb_it inside a Jupyter Notebook environment as the int
 
 
 ## Outline of orb_it's Functionality
-* runTest()
+* [runTest()](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Using-the-Tester#runtest)
 * Orbits Object (raiden)
   * loadOrb()
   * getOrbHorizons()
