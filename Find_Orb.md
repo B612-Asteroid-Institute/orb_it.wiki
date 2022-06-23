@@ -12,23 +12,73 @@ You can find the documentation and software at Project Pluto's website, https://
 
 For most Find_Orb can be installed with `conda`. It can be found in the conda repo here, https://anaconda.org/conda-forge/findorb. It just requires a regular conda install.
 
-## Running with orb_it
-First, you have to import it into your program,
-```
-from orb_it.backend import FINDORB
-```
-`FINDORB()`class docstring,
-```
+## FINDORB() backend
 Find_Orb integrator backend for orb_it testing.
-
-    Keyword Arguments
-    -----------------
-    config_file : str, optional
+### Keyword Arguments
+* **config_file** : str, optional,
         Path to Find_Orb's configuration file.
-
-    Attributes
-    ----------
-    name : str
+### Attributes
+  
+* **name** : str,
         Name of the integrator.
-```
 
+## Integrator Functions
+## FINDORB()._propagateOrbits()
+Propagate orbits to t1.
+
+### Parameters
+
+* **orbits** : `~orb_it.raiden.Orbits`,
+    Orbits to propagate.
+* **t1** : `~astropy.time.core.Time`,
+    Times to which to propagate each orbit.
+* **out_dir** : str, optional,
+    Save input and output files to this directory. Will create
+    a sub directory called propagation inside this directory.
+
+### Returns
+
+* **propagated** : `~pandas.DataFrame`,
+    Orbits propagated to t1 (sorted by orbit_ids and t1).
+* **process_returns** : list,
+    List of subprocess CompletedProcess objects.
+## FINDORB()._generateEphemeris()
+Generate ephemerides for each orbit and observer.
+
+### Parameters
+
+* **orbits** : `~orb_it.raiden.Orbits`,
+    Orbits to propagate.
+* **observers** : dict or `~pandas.DataFrame`,
+    A dictionary with observatory codes as keys and observation_times (`~astropy.time.core.Time`) as values.
+* **out_dir** : str, optional,
+    Save input and output files to this directory. Will create
+    a sub directory called ephemeris inside this directory.
+
+### Returns
+
+* **ephemeris** : `~pandas.DataFrame`,
+    Ephemerides for each orbit and observer.
+* **process_returns** : list,
+    List of subprocess CompletedProcess objects.
+## FINDORB()._orbitDetermination()
+Determine orbits from a set of observations.
+
+### Parameters
+
+* **observations** : `~pandas.DataFrame`,
+    DataFrame containing the observational data.
+* **full_output** : `bool`, optional,
+    If True, return the ephemeris and the process return codes and residuals.
+* **out_dir** : `str`, optional,
+    Path to the output directory.
+
+### Returns
+
+* **od_orbits** : `~pandas.DataFrame`,
+    DataFrame containing the orbital data.
+* If full_output is True,
+   * **od_orbit_members** : `~pandas.DataFrame`,
+    DataFrame containing the residuals.
+   * **process_returns** : `list`,
+    List of return statements from subprocess.run() calls.
