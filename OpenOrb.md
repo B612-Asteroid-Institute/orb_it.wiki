@@ -1,8 +1,9 @@
 OpenOrb (oorb or pyoorb) is an open-source orbit-computation package.
 
-From Open Orb's [wiki](https://github.com/oorb/oorb/wiki),
-> OOrb contains, e.g., the statistical orbital ranging method (hereafter referred to as Ranging). Ranging is used to solve the orbital inverse problem of computing non-Gaussian orbital-element probability density functions (p.d.f.s) based on input astrometry.
 
+> OpenOrb is built on a well-established Bayesian inversion theory, which means that it is to a large part complementary to orbit-computation packages currently available. In particular, OpenOrb is the first package that contains tools for rigorously estimating the uncertainties resulting from the inverse problem of computing orbital elements using scarce astrometry. In addition to the well-known least-squares method, OpenOrb also contains both Monte-Carlo (MC) and Markov-Chain MC (MCMC; Oszkiewicz et al. [2009]) versions of the statistical ranging method.
+
+-*Excerpt from the abstract of [Granvik et al. 2009](https://onlinelibrary.wiley.com/doi/10.1111/j.1945-5100.2009.tb01994.x)*
 
 
 ## Installation
