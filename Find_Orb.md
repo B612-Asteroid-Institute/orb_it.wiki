@@ -1,5 +1,12 @@
 
-Find_Orb was created by Bill Gray as a personal project to track asteroids. You can find the documentation and software at Project Pluto's website, https://www.projectpluto.com/find_orb.htm.
+Find_Orb was created by Bill Gray as a personal project to track asteroids. 
+
+
+> Inquiring Minds are sometimes curious about the entire "black art" of turning astrometric data into orbital elements. This was my main motivation for writing Find_Orb. (And it's turned out to be useful for instructional purposes; I occasionally hear from people using Find_Orb as part of their coursework.) You can find out what effect Jupiter has on the orbit of an object of interest, or how certain observations worked to change the knowledge of the orbit.
+
+-*Bill Gray on why [Find_Orb exists](https://www.projectpluto.com/find_orb.htm#Why_Find_Orb)*
+
+You can find the documentation and software at Project Pluto's website, https://www.projectpluto.com/find_orb.htm.
 
 ## Installation
 
