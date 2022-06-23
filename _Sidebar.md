@@ -1,7 +1,7 @@
 - [Introduction](https://github.com/B612-Asteroid-Institute/orb_it/wiki)
 - [Installation](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Installation)
 - [Usage](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Usage),
-  * Testing Integrators
+  * [Testing Integrators](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Using-the-Tester)
   * Orbits Object (raiden)
   * Backend Functions
 - [Integrators](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Integrators),
