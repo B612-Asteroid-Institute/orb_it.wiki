@@ -1,5 +1,9 @@
+OpenOrb (oorb or pyoorb) is an open-source orbit-computation package.
 
-OpenOrb is another open-source integrator with statistical-ranging features for Orbit Determination. You can find the source code and (incomplete) wiki here, https://github.com/oorb/oorb.
+From Open Orb's [wiki](https://github.com/oorb/oorb/wiki),
+> OOrb contains, e.g., the statistical orbital ranging method (hereafter referred to as Ranging). Ranging is used to solve the orbital inverse problem of computing non-Gaussian orbital-element probability density functions (p.d.f.s) based on input astrometry.
+
+
 
 ## Installation
 Open Orb's [wiki](https://github.com/oorb/oorb/wiki/Installation) provides helpful instructions on how to install OpenOrb. The install must include its python wrapper `pyoorb` for orb_it to work properly.
@@ -31,4 +35,14 @@ Attributes
 ----------
     name : str
         Name of the integrator.
+```
+### Ranging Issues
+From Open Orb's [wiki](https://github.com/oorb/oorb/wiki),
+> Ranging is optimized for cases where the amount of astrometry is scarce or spans a relatively short time span. Ranging-based methods have successfully been applied to a variety of different topics such as rigorous ephemeris prediction, orbital-element-distribution studies for trans-neptunian objects, the computation of invariant collision probabilities between NEOs and the Earth, detecting linkages between astrometric asteroid observations within an apparition as well as between apparitions, and in the rigorous analysis of the impact of orbital arc-length and/or astrometric uncertainty on the uncertainty of the resulting orbits.
+
+#### Bibiliography
+```
+Granvik, M., Virtanen, J., Oszkiewicz, D., Muinonen, K. (2009). 
+OpenOrb: Open-source asteroid orbit computation software including statistical ranging. 
+Meteoritics & Planetary Science 44(12), 1853-1861.
 ```
