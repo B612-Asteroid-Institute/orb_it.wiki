@@ -2,7 +2,7 @@
 
 `Orb_it` (Orbital Integrator Tester) is a python-based end-to-end testing package that tests orbit prediction accuracy for Open Source Orbit Integrators. 
 
-It can support [Find_Orb](https://www.projectpluto.com/find_orb.htm), [OpenOrb](https://github.com/oorb/oorb), and [OrbFit](http://adams.dm.unipi.it/~orbmaint/orbfit/OrbFit/doc/help.html). This wiki will outline [installing](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Installation), [running](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Usage), and modifying this package.
+It can support [Find_Orb](https://www.projectpluto.com/find_orb.htm), [OpenOrb](https://github.com/oorb/oorb), and [OrbFit](http://adams.dm.unipi.it/~orbmaint/orbfit/OrbFit/doc/help.html). This wiki will outline [installing](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Installation), [running](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Usage), and [modifying](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Backend-Functions#modifying-or-contributing-new-integrator-support) this package.
 
 Besides testing integrators, orb_it provides robust python integrator wrappers for the three integrators it supports. These can be used independently of the tester. 
 
