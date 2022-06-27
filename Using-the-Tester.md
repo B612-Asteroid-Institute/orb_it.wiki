@@ -1,7 +1,15 @@
 For an interactive demo, you can find a Jupyter Notebook in the [demo folder](https://github.com/B612-Asteroid-Institute/orb_it/tree/main/demo).
 
 This page will go over the functionality and features of the main tester of orb_it.
-
+## The Basic Test
+The main functionality of orb_it is in its testing procedure. The basic framework of the test is as follows,
+1. Input an initial orbit state at a specified t0 time and a set of times to generate observations over.
+2. Generate Ephemerides using the integrator over the set of times provided in the first step. (A user can also
+provide an astrometric error here to simulate real observational inaccuracies)
+3. Use the integrator’s Orbit Determination function to fit the Ephemeris observations to obtain an orbital state
+at the time of the last observation.
+4. Propagate the initial input orbit to the time of the last generated observation.
+5. Compare the orbital state vectors from step 3 to the vectors from step 4.
 ## runTest()
 Runs the end-to-end test for a list of orbits. Generates ephemeris, 
 conducts orbit determination, and propagates the initial orbits to the final 
@@ -128,5 +136,7 @@ It is varied over fourth (fourth parameter loop).
 This parameter allows you to save the files generated during the test so that they can be analyzed further. It has a general file path guideline of, 
 
 `{out}/{orbit_id}/{days propagated}_{error}_{timestamp}/{integrator}/{function or process}/files`
+
+**NOTE:** Some integrators have special paths for saving their files, and some backends produce bash files for easy reproducibility.
 
 Some integrator functionality may make `out` cumbersome with how many files are generated. With this, a waiver that can be specified before the first trial will be generated acknowledging that you know the risks of saving these files.
