@@ -8,3 +8,4 @@
   * [Find_Orb](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Find_Orb)
   * [OpenOrb](https://github.com/B612-Asteroid-Institute/orb_it/wiki/OpenOrb)
   * [OrbFit](https://github.com/B612-Asteroid-Institute/orb_it/wiki/OrbFit)
+- [Acknowledgements and Comments](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Acknowledgments-and-Comments)
