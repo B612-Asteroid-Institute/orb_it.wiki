@@ -11,3 +11,5 @@ This documentation wiki is not synced to the docstrings in orb_it. These should 
 
 # Citation Information
 As AAS Research Note is in progress.
+
+See [Acknowledgements](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Acknowledgments-and-Comments)
