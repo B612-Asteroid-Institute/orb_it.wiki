@@ -22,9 +22,9 @@ Open Orb integrator backend for orb_it testing.
         Defines the path to the "data" folder where OORB configuration files are.
 * **multi_ranging** : int, optional,
         Indicates which multi_ranging method to use for an initial Orbit Determination fit. Defaults to 1.
-        * 0 for no multi_ranging, all observations are given for initial fit. (Can be unstable for long arcs, more stable for short arcs)
-        * 1 for basic multi_ranging, observations are split up into groups of 3-4, then fit separately. (Somewhat stable for longer arcs)
-        * 2 for OrbFit style ranging, the first, middle, and last observations are only given to the fitter. (Somewhat stable for longer arcs)
+    * 0 for no multi_ranging, all observations are given for initial fit. (Can be unstable for long arcs, more stable for short arcs)
+    * 1 for basic multi_ranging, observations are split up into groups of 3-4, then fit separately. (Somewhat stable for longer arcs)
+    * 2 for OrbFit style ranging, the first, middle, and last observations are only given to the fitter. (Somewhat stable for longer arcs)
 
 ### Attributes
 
