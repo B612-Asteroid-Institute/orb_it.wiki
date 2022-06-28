@@ -8,7 +8,7 @@ The main functionality of orb_it is in its testing procedure. The basic framewor
 provide an astrometric error here to simulate real observational inaccuracies)
 3. Use the integrator’s Orbit Determination function to fit the Ephemeris observations to obtain an orbital state
 at the time of the last observation.
-4. Propagate the initial input orbit to the time of the last generated observation.
+4. Propagate the initial input orbit to the time of the last generated observation or the time of the orbit from step 3.
 5. Compare the orbital state vectors from step 3 to the vectors from step 4.
 ## runTest()
 Runs the end-to-end test for a list of orbits. Generates ephemeris, 
