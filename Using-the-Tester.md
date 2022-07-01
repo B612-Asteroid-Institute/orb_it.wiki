@@ -15,7 +15,7 @@ Runs the end-to-end test for a list of orbits. Generates ephemeris,
 conducts orbit determination, and propagates the initial orbits to the final 
 time and returns the comparison.
 ### Parameters
-* **orbits** : orbit object `~orb_it.raiden.Orbits`
+* **orbits** : orbit python object `~orb_it.raiden.Orbits`
     Orbits to be tested.
 * **observatory_code**: str or list of strings
     MPC Observatory code(s) for the observatory to be tested. (500 for Geocenter)
@@ -80,7 +80,7 @@ time and returns the comparison.
         The z velocity difference between the orbit determination result and the propagated orbit.
         Measured in meters per second.
     * rms delta ra [arcsec] : float, choose `full_output=True` to get this value
-        The root mean square difference of the Right Acension of the Residuals from Orbit Determination.
+        The root mean square difference of the Right Ascension of the Residuals from Orbit Determination.
         Measured in arcseconds.
     * rms delta dec [arcsec] : float, choose `full_output=True` to get this value
         The root mean square difference of the Declination of the Residuals from Orbit Determination.
@@ -92,9 +92,9 @@ time and returns the comparison.
 ## Varying Parameters with `runTest()`
 You can vary specific parameters if given to `runTest()` as a list or array.
 ### Varying `orbits`
-You can supply multiple different orbits in one object (see orbits object) and it will be varied over first (ie it will be the first parameter loop).
+You can supply multiple different orbits in one python orbits object (see [orbits Object](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Handling-Orbits)) and it will be varied over first (ie it will be the first parameter loop).
 ### Varying `dts`
-You can supply many different `dts` to the tester. You can supply a single array of floats which acts as days added on to the `t0` time of the orbit (a single arc). Example,
+You can supply many different `dts` (observational arcs) to the tester. You can supply a single array of floats which acts as days added on to the `t0` time of the orbit (a single arc). Example,
 ```
 # If you specify dts as 
 dts = np.arange(0, 30, 1)
