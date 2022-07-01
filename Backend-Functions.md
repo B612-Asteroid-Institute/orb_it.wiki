@@ -30,6 +30,6 @@ Example,
 from .integrator import *
 ```
 It should work just fine if the new integrator can take the same inputs and outputs as the ones currently supported. In general, new backends should be able to:
-* Handle [Orbits Objects](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Handling-Orbits)
+* Handle [Orbits Objects](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Handling-Orbits) (Python Objects)
 * Read and Output Pandas DataFrames and `.csv` files
 * Can iterate over orbits (if given multiple orbits in one function call)
