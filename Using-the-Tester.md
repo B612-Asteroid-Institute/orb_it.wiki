@@ -132,6 +132,13 @@ obsc = ['500', 'I11', '664']
 ```
 It is varied over fourth (fourth parameter loop).
 
+### Varying over backend (integrator)
+You can pass a list of supported integrator backend objects to `backend=`. Example,
+```
+integs = [FINDORB(),PYOORB(),ORBFIT()]
+runTest(...,backend=integs,...)
+```
+It is varied over fifth (fifth parameter loop)
 ## Using `out`
 This parameter allows you to save the files generated during the test so that they can be analyzed further. It has a general file path guideline of, 
 
