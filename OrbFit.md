@@ -6,8 +6,37 @@ OrbFit is a Fortran-based Orbit Integrator with connections to the [Minor Planet
 OrbFit's (outdated) documentation can be found here, http://adams.dm.unipi.it/~orbmaint/orbfit/OrbFit/doc/help.html
 
 ## Installation
-The current install of OrbFit for Linux can be found here, http://adams.dm.unipi.it/~orbmaint/orbfit/. Detailed instructions on how to properly install OrbFit will be coming soon.
+The current install of OrbFit for Linux can be found here, http://adams.dm.unipi.it/~orbmaint/orbfit/. You will also need a Fortran compiler (e.g. `gfortran`). Installation instructions are as follows:
 
+1. Make a directory called `orbfit` and cd into it,
+```
+mkdir orbfit
+cd orbfit
+```
+2. Download OrbFit and unpack the download using `tar`. Example,
+```
+wget http://adams.dm.unipi.it/orbfit/OrbFit5.0.7.tar.gz
+tar xvzf OrbFit5.0.7.tar.gz
+```
+3. Configure Fortran compiler,
+```
+./config -O gfortran
+```
+4. Call `make`
+```
+make
+```
+5. Install a JPL Binaries file into `orbfit/lib` and rename it `jpleph`, an example can be found at https://ssd.jpl.nasa.gov/ftp/eph/planets/Linux/de431/
+```
+cd lib
+wget -O jpleph https://ssd.jpl.nasa.gov/ftp/eph/planets/Linux/de431/lnxm13000p17000.431
+```
+6. Copy `AST17.bai_431_fcct` and `AST17.bep_431_fcct` to `lib` and rename,
+```
+cp ~/orbfit/tests/bineph/testout/AST17.bai_431_fcct ~/orbfit/lib/AST17.bai
+cp ~/orbfit/tests/bineph/testout/AST17.bep_431_fcct ~/orbfit/lib/AST17.bep
+```
+At this point, OrbFit should be installed.
 ## ORBFIT() Backend
 
 OrbFit integrator backend for orb_it testing.
