@@ -108,5 +108,5 @@ Determine orbits from a set of observations.
 * **od_orbits** : `~pandas.DataFrame`,
             DataFrame containing the orbital data.
 
-## Tips and Tricks (for using outside or orb_it)
+## Tips and Tricks (for using outside of orb_it)
 * When inputting KEP elements in a `.eq1` file, make sure the angular values are in degrees. OrbFit may assume that KEP elements are in degrees and automatically convert to radians.
