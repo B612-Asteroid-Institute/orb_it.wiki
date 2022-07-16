@@ -20,9 +20,20 @@ THIS FUNCTION SHOULD BE DEFINED BY THE USER.
 
 ## Modifying or Contributing New Integrator Support
 
-These base backend functions serve as a groundwork for adding in a new backend class integrator. If a function is not implemented in the backend, it will raise a `NotImplementedError` with the text "This backend does not have {function} implemented.".
+These base backend functions serve as a groundwork for adding in a new backend class integrator. It acts as a super-class once you import `Backend` into your `integrator.py` file and use it in your class header. Example,
 
-In order to fully add in new integrator support, you must add the integrator backend class name to [`./orb_it/orb_it/backend/__init__.py`](https://github.com/B612-Asteroid-Institute/orb_it/blob/main/orb_it/backend/__init__.py)
+```
+#importing Backend
+from .backend import Backend
+
+# Adding Backend into integrator class
+class integrator(Backend):
+```
+It is necessary to call `super().__init__(name="integratorname",**kwargs)` in the class initializer function since the integrator needs a string name to work with orb_it.
+
+If a function is not implemented in the backend, it will raise a `NotImplementedError` with the text "This backend does not have {function} implemented.".
+
+In order to fully add in new integrator support, you must add the integrator backend class name to [`./orb_it/orb_it/backend/__init__.py`](https://github.com/B612-Asteroid-Institute/orb_it/blob/main/orb_it/backend/__init__.py). This means it has to be in the `./backend/` directory in order for it to work.
 
 Example,
 ```
