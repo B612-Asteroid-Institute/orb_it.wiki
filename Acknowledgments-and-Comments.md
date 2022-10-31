@@ -3,3 +3,4 @@ This documentation was initially compiled and written by Aidan Berres, under the
 
 ## Comments
 * [AAS Research Note](https://iopscience.iop.org/article/10.3847/2515-5172/ac8e08)
+* [Licensing Clause](https://github.com/B612-Asteroid-Institute/orb_it/blob/main/LICENSE.md)
