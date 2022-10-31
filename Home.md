@@ -10,6 +10,9 @@ Besides testing integrators, orb_it provides robust python integrator wrappers f
 This documentation wiki is not synced to the docstrings in orb_it. These should be taken as **rough outlines** of what each function actually takes in and returns out. To see the most updated version of the documentation, look at each function's docstring.
 
 # Citation Information
-As AAS Research Note is in progress.
+Please cite the research note on this project, https://iopscience.iop.org/article/10.3847/2515-5172/ac8e08
+
+A suggested citation would be,
+> Aidan Berres *et al* 2022 *Res. Notes AAS* **6** 174
 
 See [Acknowledgements](https://github.com/B612-Asteroid-Institute/orb_it/wiki/Acknowledgments-and-Comments)
